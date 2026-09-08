@@ -8,14 +8,19 @@ On a droid's access point there is no route to GitHub. So anything that reaches 
 
 ## Before you leave the network
 
-Two buttons in the launcher's maintenance section. Press both:
+Three buttons in the launcher's maintenance section. Press all three:
 
 | Button | What it fetches |
 |---|---|
 | **Update tools** | The current NaviCore config tool and WCB Wizard from GitHub Pages |
-| **Update firmware** | Every firmware image you could need, for both products |
+| **Download firmware** | Every firmware image you could need, for both products |
+| **Download docs** | The NaviCore, WCB and Intellex wikis |
 
-**Update firmware** deliberately over‑fetches — both WCB families, and *both* ESP32‑S3 flash sizes. Which one a given board needs is only knowable once it has been interrogated, and that happens later, when you are offline and it is too late to go and get the other one.
+> **"Download firmware" does not touch your boards.** It copies firmware files onto
+> your computer so you can flash later with no internet. Flashing a board is done in
+> the tools, on the board you choose.
+
+**Download firmware** deliberately over‑fetches — both WCB families, and *both* ESP32‑S3 flash sizes. Which one a given board needs is only knowable once it has been interrogated, and that happens later, when you are offline and it is too late to go and get the other one.
 
 ---
 
@@ -42,11 +47,31 @@ Each tool carries its own version stamp, written by its repo's pre‑commit hook
 
 ---
 
+## The documentation, offline
+
+**Download docs** stores all three wikis — this one, NaviCore's and the WCB's — on
+your computer. **Open docs** reads them in a window of their own, with the same
+sidebar and links as on GitHub, and no network involved.
+
+That matters more than it might sound: documentation is what you reach for when
+something is not going the way you expected, and on a droid's access point there is
+no route to GitHub to read it.
+
+All three are stored together and update together, and the copy is replaced only
+once every page has arrived — so a failed download leaves the previous copy intact
+rather than half-replacing it.
+
+> **Very large images stay online.** The WCB wiki's assembly photographs are 6–7 MB
+> each; downloaded whole it alone would be over 120 MB. Anything over 1 MB is left
+> behind, and the page shows a link to it instead of the picture. All three wikis
+> together come to about 10 MB.
+
 ## Offline behaviour
 
 Once the cache is filled, everything important works with no network:
 
 - **Both tools** load from disk
+- **The wikis** are read from disk
 - **Flashing** uses cached images
 - **Discovery, connecting, configuring** never needed the internet in the first place
 

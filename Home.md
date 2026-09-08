@@ -8,13 +8,13 @@ Named for the Intellex, the droid brain Industrial Automaton fits to an R2‑ser
 
 ## Why it exists
 
-The browser tools are good, and Intellex does not replace them — it **hosts the same tools, unmodified**, and gives them two things a browser cannot:
+The browser tools are good, and Intellex does not replace them — it **hosts the same tools, unmodified**, and gives them three things a browser cannot:
 
 | | In a browser | In Intellex |
 |---|---|---|
 | **Opening a serial port** | Chrome asserts DTR/RTS inside `open()`, and there is no way to stop it — **the droid reboots on every page refresh** | Opens the port without touching the control lines. No reboot. |
 | **Talking over WiFi** | A page served from `https://…github.io` cannot open `ws://` to a board (mixed content) | The page and the socket share one local origin, so WiFi is just another cable |
-| **Working with no internet** | The tool has to be fetched | Tools *and* firmware are bundled and cached on disk |
+| **Working with no internet** | The tool has to be fetched | Tools, firmware *and* the wikis are kept on disk |
 
 That first row is the reason this exists. It is not a preference — no browser‑side work can fix it.
 
@@ -26,7 +26,7 @@ That first row is the reason this exists. It is not a preference — no browser�
 2. **Plug in a cable, or join the droid's WiFi** → [[Connecting]]
 3. **Pick your droid** in the launcher, choose a layout, and the tool opens → [[Using the Tools]]
 
-Before a con, run **Update tools** and **Update firmware** once while you still have a network → [[Updating and Offline Use]].
+Before a con, press **Update tools**, **Download firmware** and **Download docs** once while you still have a network → [[Updating and Offline Use]].
 
 ---
 
