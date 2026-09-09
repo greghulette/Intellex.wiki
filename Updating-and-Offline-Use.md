@@ -8,7 +8,9 @@ On a droid's access point there is no route to GitHub. So anything that reaches 
 
 ## Before you leave the network
 
-Three buttons in the launcher's maintenance section. Press all three:
+The launcher's right‑hand panel always shows three **Maintenance** lines — tools, firmware and everything else — with an amber dot against anything that needs attention and a count in the top bar. Nothing important can hide behind a collapsed panel.
+
+The buttons themselves live in **Updates, firmware, docs and logs** at the bottom of the window. Press all three:
 
 | Button | What it fetches |
 |---|---|
@@ -72,7 +74,7 @@ Once the cache is filled, everything important works with no network:
 
 - **Both tools** load from disk
 - **The wikis** are read from disk
-- **Flashing** uses cached images
+- **Flashing** uses cached images — over a cable, and **over the air**
 - **Discovery, connecting, configuring** never needed the internet in the first place
 
 If something genuinely is not cached, you get a clear miss rather than a substitution. Intellex will not quietly hand you `main`'s firmware when you asked for a branch's.

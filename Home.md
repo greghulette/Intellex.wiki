@@ -24,7 +24,7 @@ That first row is the reason this exists. It is not a preference — no browser�
 
 1. **Install it** → [[Installing]]
 2. **Plug in a cable, or join the droid's WiFi** → [[Connecting]]
-3. **Pick your droid** in the launcher, choose a layout, and the tool opens → [[Using the Tools]]
+3. **Pick your droid** in the launcher, choose a layout, press **Connect and open** → [[Using the Tools]]
 
 Before a con, press **Update tools**, **Download firmware** and **Download docs** once while you still have a network → [[Updating and Offline Use]].
 

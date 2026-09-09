@@ -50,6 +50,17 @@ Two things to know:
 
 ---
 
+## Over the air, through a relay
+
+You do not need a cable to reprogram a board that is already in the droid. Both tools can push firmware **over the air**:
+
+- **NaviCore** — *Update over WCB (OTA)* streams the new firmware through a WCB or relay over ESP‑NOW, verifies it, and reboots. Brick‑safe, and your configuration is kept.
+- **The Wizard** — a remote board updates over the mesh automatically; a tethered one goes over the cable.
+
+**This works with no internet.** The image comes from the same local cache a cabled flash uses, so on a con floor — joined to the droid's WiFi, with no route to GitHub — an OTA through the relay still has something to send.
+
+> A **cabled** flash is the different one: it needs a real USB connection, because entering the bootloader requires the DTR/RTS lines that WiFi does not have. That is what OTA exists to avoid.
+
 ## Flashing with no internet
 
 Images you have flashed before are kept on disk, and Intellex falls back to them when there is no network. To fill that cache deliberately — which is what you want before a con — see [[Updating and Offline Use]].

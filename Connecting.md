@@ -1,8 +1,10 @@
 # Connecting
 
-When Intellex opens it shows the **launcher** — a chooser with two sections, **Over WiFi** and **Over USB**. Pick one entry and the config tool opens against it.
+When Intellex opens it shows the **launcher**: everything it can reach on the left, and a panel on the right telling you what you have picked and what will happen.
 
-Both routes end at the same place. The page you use is identical either way; only the far end of the link differs.
+Pick a device, choose a layout if you want something other than the last one, then press **Connect and open**. Nothing happens until you press it — clicking a row only selects it, so a misclick costs you nothing.
+
+The list holds cables and networks together, with **All / WiFi / USB** tabs to narrow it. Both routes end at the same place: the page you use is identical either way, and only the far end of the link differs.
 
 ---
 
@@ -49,6 +51,12 @@ If an entry looks wrong, read that line first. [[Troubleshooting]] covers what t
 
 - **Rescan** — probes again. Boards take a few seconds after power‑up.
 - **Open the tool anyway** — opens the config tool with no link attached. Useful for editing a saved config, browsing the command library, or flashing a board you are about to plug in.
+
+The launcher keeps watching on its own for a couple of minutes when it can see something that is not answering yet, so a board still booting turns up without you pressing anything.
+
+## Light and dark
+
+The **Light mode / Dark mode** button in the top bar switches the theme, and the choice is remembered. On a first run it follows whatever your operating system is set to.
 
 ---
 
