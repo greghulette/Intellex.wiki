@@ -22,11 +22,11 @@ That first row is the reason this exists. It is not a preference — no browser�
 
 ## Quick start
 
-1. **Install it** → [[Installing]]
+1. **[Download the latest Intellex](https://github.com/greghulette/Intellex/releases/latest)** and install it → [[Installing]]
 2. **Plug in a cable, or join the droid's WiFi** → [[Connecting]]
 3. **Pick your droid** in the launcher, choose a layout, press **Connect and open** → [[Using the Tools]]
 
-Before a con, press **Update tools**, **Download firmware** and **Download docs** once while you still have a network → [[Updating and Offline Use]].
+Before a con, open **Settings** and press **Update tools**, **Download firmware** and **Download docs** once while you still have a network → [[Updating and Offline Use]]. Intellex tells you itself when a newer version of the app is out.
 
 ---
 
@@ -34,7 +34,7 @@ Before a con, press **Update tools**, **Download firmware** and **Download docs*
 
 | Page | What's in it |
 |---|---|
-| [[Installing]] | Windows and macOS, where it puts things, running from source |
+| [[Installing]] | The download, Windows and macOS, updating the app, running from source |
 | [[Connecting]] | The launcher, USB vs WiFi, droids, WCBs and relays |
 | [[Using the Tools]] | One window or two, side by side, switching the link |
 | [[Flashing]] | Flashing a NaviCore or a WCB, and choosing a firmware branch |

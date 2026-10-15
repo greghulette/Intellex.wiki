@@ -8,9 +8,9 @@ On a droid's access point there is no route to GitHub. So anything that reaches 
 
 ## Before you leave the network
 
-The launcher's right‑hand panel always shows three **Maintenance** lines — tools, firmware and everything else — with an amber dot against anything that needs attention and a count in the top bar. Nothing important can hide behind a collapsed panel.
+The launcher's right‑hand panel always shows the **Maintenance** lines — Intellex itself, the tools, the firmware and everything else — with an amber dot against anything that needs attention and a count in the top bar. Nothing important can hide behind a collapsed panel.
 
-The buttons themselves live in **Updates, firmware, docs and logs** at the bottom of the window. Press all three:
+The buttons themselves live in the **Settings** panel — the **Settings** button at the top of the window opens it. Press all three:
 
 | Button | What it fetches |
 |---|---|
@@ -63,10 +63,15 @@ All three are stored together and update together, and the copy is replaced only
 once every page has arrived — so a failed download leaves the previous copy intact
 rather than half-replacing it.
 
-> **Very large images stay online.** The WCB wiki's assembly photographs are 6–7 MB
-> each; downloaded whole it alone would be over 120 MB. Anything over 1 MB is left
-> behind, and the page shows a link to it instead of the picture. All three wikis
-> together come to about 10 MB.
+> **Every picture is downloaded, at full size.** The WCB wiki's assembly photographs
+> are 6–7 MB each, so the three wikis together come to about 125 MB. A picture that
+> could not be downloaded shows as a link to the online copy instead.
+
+## Updating Intellex itself
+
+New versions of the app are published as releases: **[the latest Intellex](https://github.com/greghulette/Intellex/releases/latest)**. You rarely need that page after the first install — Intellex looks for a newer release by itself once each time it starts (only with a network; it never installs on its own) and says so on its **Maintenance** line. **Settings → Intellex itself → Update Intellex** then downloads the release for your computer, checks it against the release's published checksums, keeps the version you had, and restarts. A droid link drops for a few seconds and comes back. It will not start while a board is being flashed.
+
+A new version of Intellex carries the tools, the wikis and the firmware as they were when it was built, so it never opens with older ones than it shipped — unless you have since fetched newer ones, or the tool for a firmware branch you chose.
 
 ## Offline behaviour
 

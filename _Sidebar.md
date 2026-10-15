@@ -2,6 +2,8 @@
 
 **[[Home]]**
 
+**[⬇ Download Intellex](https://github.com/greghulette/Intellex/releases/latest)**
+
 **Setup**
 - [[Installing]]
 - [[Connecting]] — start here
