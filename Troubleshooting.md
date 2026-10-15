@@ -1,6 +1,6 @@
 # Troubleshooting
 
-Start with **Show log** in the launcher's maintenance section. It records what Intellex itself did — what it probed, what answered, what it flashed — and usually names the problem outright.
+Start with **Settings → Show log** in the launcher. It records what Intellex itself did — what it probed, what answered, what it flashed — and usually names the problem outright.
 
 ---
 
@@ -81,7 +81,7 @@ Use an application‑only update (which does not touch the bootloader), or flash
 
 Your firmware and your config tool are on different branches. A branch build that adds a config field is unreachable from a `main`‑branch tool that has no widget for it.
 
-Check the branch in the launcher's maintenance section. Note that not every branch publishes a tool — when one does not, Intellex falls back to `main` and says so in the log.
+Check the branch under **Settings** in the launcher. Note that not every branch publishes a tool — when one does not, Intellex falls back to `main` and says so in the log.
 
 ---
 
