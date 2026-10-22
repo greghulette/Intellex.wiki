@@ -48,7 +48,7 @@ Intellex checks for a newer release by itself once each time it starts (only whe
 
 ## Where it keeps things
 
-Your settings, the updated tool bundles and the offline firmware cache live outside the app, so an app update never disturbs them:
+Your settings (the access tokens you have saved for droids among them, in `settings.json`), the updated tool bundles and the offline firmware cache live outside the app, so an app update never disturbs them:
 
 | Platform | Location |
 |---|---|

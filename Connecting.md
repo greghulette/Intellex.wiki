@@ -45,6 +45,30 @@ Each WiFi entry also reports **which of your network adapters** carried the traf
 
 If an entry looks wrong, read that line first. [[Troubleshooting]] covers what to do about it.
 
+### Unlocking a droid
+
+A NaviCore, a WCB or a management relay can have an **access token** set — the login for its WiFi console. A WCB that joins a network always has one. Until something logs in, a board like that answers nothing at all, so the launcher cannot tell yet what it is. It lists it as a **locked droid**:
+
+```
+Locked droid at 192.168.4.1
+needs its access token · "R2-Dome" (192.168.4.1) · via Wi-Fi 2
+```
+
+Select it and a box above **Connect and open** asks for the token. Type the one set on the board and press **Save and connect**. Intellex logs in, asks the board what it is, and connects to it as whatever it turns out to be — a WCB or a relay still gets its doorway to the mesh.
+
+The token is the one in the board's WiFi settings: the **Access Token** field in the WCB Wizard (or `?WIFI,TOKEN,<token>` on a WCB's console), or the access token in the NaviCore config tool's droid‑WiFi settings.
+
+- **Remembered, per board.** You type a token once. Intellex keeps it on this computer and logs in with it every time it connects to that board, from then on.
+- **Sent to that board alone, and only when it asks.** Every droid's access point is `192.168.4.1`, so a token is filed under the board itself — its hardware address — never under the address. Joining another droid's network cannot hand one droid's token to the next. A board with no token, or on firmware from before tokens, is never sent one.
+- **A board that changes how it connects may ask once more.** Its radio has a different hardware address when it hosts its own network and when it joins a router, so a board moved from one to the other asks for its token again.
+- **USB needs none.** A token guards WiFi connections only; over a cable nothing changes.
+
+**If the board refuses the token**, the row says *refused the saved access token* and the box asks again. Intellex never resends a token the board has refused: each wrong try locks the board's sign‑in for a second, for every app connected to it. Type the right one and save.
+
+**If a board asks while a tool is open** — someone changed its token, say — a banner across the top of the tool asks for it, and the top bar says *needs its access token*. Intellex holds the link meanwhile, and logs in as soon as you press **Save**.
+
+The tokens live in Intellex's settings file, in the data folder listed in [[Installing]] — in plain text, the same way a WCB's backup carries its token. They never appear in the log.
+
 ---
 
 ## If nothing is found

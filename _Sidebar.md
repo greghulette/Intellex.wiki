@@ -7,6 +7,7 @@
 **Setup**
 - [[Installing]]
 - [[Connecting]] — start here
+- [Unlocking a droid](Connecting#unlocking-a-droid) — its access token
 - [[Using the Tools]]
 
 **Reference**

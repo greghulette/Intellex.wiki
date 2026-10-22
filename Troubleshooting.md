@@ -51,6 +51,16 @@ If you need both at once, add host routes for just the droid's addresses via the
 
 ---
 
+## It says "Locked droid", or "refused the saved access token"
+
+The board has an **access token** set, and Intellex has none for it — or the one it has is wrong. Select the row, type the token set on the board, and press **Save and connect**. See [[Connecting]] → *Unlocking a droid*.
+
+- **Refused again?** The token must match exactly — it is case‑sensitive. Intellex waits out the board's one‑second lockout before trying the one you just saved, so a right token is not refused for coming too soon.
+- **Forgotten the token?** Set a new one on the board over USB — `?WIFI,TOKEN,<token>` on a WCB, or the NaviCore config tool over direct USB — then enter it here.
+- **A WCB in JOIN mode that never appears at all** may have no token: from current firmware a JOIN board without one keeps its WiFi off. Its console says `JOIN REFUSED` at boot; set a token over USB and reboot it.
+
+---
+
 ## Intellex keeps disconnecting my WiFi
 
 When Intellex is trying to reach a droid over WiFi and cannot, it will **re‑associate the adapter for that network** — because the usual cause is a stale association after a board reboot, and re‑associating is the actual fix.

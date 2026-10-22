@@ -35,11 +35,11 @@ Before a con, open **Settings** and press **Update tools**, **Download firmware*
 | Page | What's in it |
 |---|---|
 | [[Installing]] | The download, Windows and macOS, updating the app, running from source |
-| [[Connecting]] | The launcher, USB vs WiFi, droids, WCBs and relays |
+| [[Connecting]] | The launcher, USB vs WiFi, droids, WCBs and relays, unlocking a droid with its access token |
 | [[Using the Tools]] | One window or two, side by side, switching the link |
 | [[Flashing]] | Flashing a NaviCore or a WCB, and choosing a firmware branch |
 | [[Updating and Offline Use]] | Keeping the tools current, and working with no network at all |
-| [[Troubleshooting]] | It cannot see my droid, the board rebooted, the window is off screen |
+| [[Troubleshooting]] | It cannot see my droid, a locked droid, the board rebooted, the window is off screen |
 
 For the droid and board themselves, the existing wikis are still the reference — this one only covers the desktop app:
 
